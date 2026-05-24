@@ -3,16 +3,17 @@
 namespace Database\Seeders;
 
 use App\Models\Alumno;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class AlumnosTableSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
     public function run(): void
     {
-        Alumno::factory()->count(50)->create();
+        $this->command->info('Creando 8,000 alumnos...');
+        Alumno::factory()->count(2000)->create();
+        Alumno::factory()->count(2000)->create();
+        Alumno::factory()->count(2000)->create();
+        Alumno::factory()->count(2000)->create();
+        $this->command->info('✓ 8,000 alumnos creados correctamente.');
     }
 }

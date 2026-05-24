@@ -11,7 +11,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             AlumnosTableSeeder::class,
             CatedraticosTableSeeder::class,  // primero catedráticos
-            CursosTableSeeder::class,         // luego cursos (necesita catedráticos)
+            CursosTableSeeder::class,         // luego cursos 
         ]);
     }
-}
+}   
